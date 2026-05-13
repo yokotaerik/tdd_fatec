@@ -26,3 +26,5 @@ pytest test_triangulo.py -v --cov=triangulo --cov-report=term-missing
 | CT13 | (3, 1, 1)  | INVALIDO   |
 | CT14 | (1, 3, 1)  | INVALIDO   |
 | CT15 | (0, 0, 0)  | INVALIDO   |
+
+![Resultado testes](image.png)

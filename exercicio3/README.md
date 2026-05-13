@@ -24,3 +24,5 @@ pytest test_funcionario.py -v --cov=funcionario --cov-report=term-missing
 | CT11 | GERENTE       | R$ 5.000     | R$ 3.500,00 (30%)   |
 | CT12 | GERENTE       | R$ 8.000     | R$ 5.600,00 (30%)   |
 | CT13 | Cargo inválido| R$ 3.000     | ValueError          |
+
+![Resultado testes](image.png)

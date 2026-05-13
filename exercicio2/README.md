@@ -31,3 +31,6 @@ pytest test_person_dao.py -v --cov=person_dao --cov=models --cov-report=term-mis
 | CT18 | Múltiplos erros simultâneos             | >= 3 erros      |
 | CT19 | save() com pessoa válida                | sem exceção     |
 | CT20 | save() com pessoa inválida              | ValueError      |
+
+
+![Resultado testes](image.png)
